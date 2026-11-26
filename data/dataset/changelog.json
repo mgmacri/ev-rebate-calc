@@ -350,5 +350,27 @@
     "removed": [],
     "changed": [],
     "consistency_issues": []
+  },
+  {
+    "dataset_version": "2026-11-26",
+    "counts": {
+      "vehicles": 133,
+      "by_fuel_type": {
+        "BEV": 98,
+        "PHEV": 35
+      },
+      "canadian_made": 13,
+      "makes": 17
+    },
+    "added": [
+      "2027-kia-sorento-phev-lx-awd",
+      "2027-mercedes-benz-cla-250-plus"
+    ],
+    "removed": [
+      "2027-kia-ev3-wind-awd",
+      "2027-kia-ev3-wind-fwd"
+    ],
+    "changed": [],
+    "consistency_issues": []
   }
 ]
