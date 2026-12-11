@@ -404,5 +404,21 @@
     "removed": [],
     "changed": [],
     "consistency_issues": []
+  },
+  {
+    "dataset_version": "2026-12-11",
+    "counts": {
+      "vehicles": 133,
+      "by_fuel_type": {
+        "BEV": 98,
+        "PHEV": 35
+      },
+      "canadian_made": 13,
+      "makes": 17
+    },
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "consistency_issues": []
   }
 ]
